@@ -1,0 +1,11 @@
+{
+    "image_db_path": "E:\\python_script\\misheng\\workflow\\product_pic",
+    "upload_records_file": "upload_records.json",
+    "image_naming_convention": {
+        "real": "实物图",
+        "prop": "宣传图",
+        "deta": "产品图"
+    },
+    "supported_formats": [".jpg", ".jpeg", ".png", ".webp"],
+    "auto_scan": true
+}

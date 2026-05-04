@@ -1,0 +1,16 @@
+{
+    "xiaohongshu": {
+        "enabled": false,
+        "workflow_id": "",
+        "api_token": "",
+        "workspace_id": "",
+        "description": "小红书发布工作流配置，启用后填入 Coze 工作流的 workflow_id"
+    },
+    "douyin": {
+        "enabled": false,
+        "workflow_id": "",
+        "api_token": "",
+        "workspace_id": "",
+        "description": "抖音发布工作流配置，启用后填入 Coze 工作流的 workflow_id"
+    }
+}
